@@ -2,6 +2,9 @@
 
 #### How a card is built
 
+![The storyboard: the hero's card, the timeline of chains and the scene cards](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/02-storyboard.png)
+*The storyboard: the hero's card, the timeline of chains and the scene cards*
+
 On top — the last frame with the scene's number and time (for a vertical video — as a square, with the face in frame), below it one line of tags, then what happens, the lines and, for a scene with its own prompt, the prompt itself in two lines — a click on the «Own prompt» heading expands it in full.
 
 #### Improve

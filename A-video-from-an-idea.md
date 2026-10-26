@@ -2,6 +2,15 @@
 
 A couple of sentences in your language turn into a storyboard, a draft video and a final. This is the studio's main path, step by step and button by button.
 
+![The idea screen: the writer, the length, the frame and the videos made so far](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/01-idea.png)
+*The idea screen: the writer, the length, the frame and the videos made so far*
+
+![The storyboard: the hero's card, the timeline of chains and the scene cards](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/02-storyboard.png)
+*The storyboard: the hero's card, the timeline of chains and the scene cards*
+
+![The film: the shot scenes, the output and the player](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/03-film.png)
+*The film: the shot scenes, the output and the player*
+
 For a 30 s video: the writer takes 20–30 s, a draft on H3 about 10 min, on LTX 3.5–4. You need the chosen model's weights and the writer.
 
 ### 1. Open the home screen

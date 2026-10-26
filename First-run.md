@@ -2,6 +2,12 @@
 
 From an empty folder to a studio that sees its video model, the writer and the tools. At the end, every «Models and settings» section has a green dot next to the models you will shoot with.
 
+![The installer: the computer check and the choice of model sets](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/09-installer.png)
+*The installer: the computer check and the choice of model sets*
+
+![The installer: downloading the engine and the sets, with pause and resume](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/10-installer-download.png)
+*The installer: downloading the engine and the sets, with pause and resume*
+
 Most of the time goes into downloads: the engine environment is about 5 GB, model weights are tens of GB. You need an NVIDIA graphics card, git, uv and Node.js.
 
 ### 1. Install the engine

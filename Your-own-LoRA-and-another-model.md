@@ -2,6 +2,9 @@
 
 At the end the video is shot with your LoRA, you know what happens when you change the model, and you see one scene on all models side by side.
 
+![The Models page: the weights by role, downloads and folders](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/08-models.png)
+*The Models page: the weights by role, downloads and folders*
+
 10 minutes plus reshooting; any model. You need a LoRA file (.safetensors) made for exactly the model you shoot with.
 
 ### 1. Put the file into the model's folder

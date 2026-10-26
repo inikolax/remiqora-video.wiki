@@ -2,6 +2,9 @@
 
 «Graph» in the «Cards / Graph» switch next to the title opens the same storyboard on a canvas: what each scene is shot from and where it goes next. The storyboard’s links are edited right on the diagram: drag a scene’s «frame» to the «start» of a later one, and that one becomes a continuation from this frame (a cutaway and a return); a click on a link selects the scene it leads into; the scene panel has «Start», «Takes» and «Scene LoRA». Everything is saved to the storyboard at once. Text, people and camera live in the cards; a separate graph with branches and a «Montage» is «Copy — project graph» at the top of the side panel, under the title (when nothing is selected).
 
+![The graph: heroes, pictures, scenes and the output on one canvas](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/06-graph.png)
+*The graph: heroes, pictures, scenes and the output on one canvas*
+
 #### Nodes
 
 On the left: the heroes (or the world, in a video without people), the style and the LoRA. In the middle: the scenes, one chain per row; a long chain wraps every 6 scenes. On the right: the join, the music and the output. The header’s color is who does the work: purple, the model shoots; green, the Writer; blue, the join and RTX; gray, your files.

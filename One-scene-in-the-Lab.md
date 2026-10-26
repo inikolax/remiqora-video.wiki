@@ -2,6 +2,9 @@
 
 At the end you will have one scene in several takes — and a prompt tested on the model you need, ready to move into the storyboard.
 
+![The lab: one scene by hand on any model](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/07-lab.png)
+*The lab: one scene by hand on any model*
+
 5–15 minutes for a take or two; any model. You only need a prompt, and optionally a start frame and a LoRA.
 
 ### 1. Open the Lab

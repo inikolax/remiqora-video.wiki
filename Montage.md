@@ -2,6 +2,9 @@
 
 The fourth step: the shot scenes on a timeline. Here you trim the start and end of scenes, reorder chains, add transitions and put in your own track. Nothing is reshot: «Build video» joins the scenes from the cache following the montage.
 
+![Montage: the player, the timeline with transitions and sound, the film's color](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/05-montage.png)
+*Montage: the player, the timeline with transitions and sound, the film's color*
+
 #### Trimming
 
 Drag a clip’s left edge to trim the scene’s start, its right edge to trim the end; the scenes after it shift on their own, and the player shows the frame at the cut. For precision, use the clip panel: «Start» and «End» in seconds within the shot, the ‹ › arrows step by a frame. A clip is no shorter than 0.5 s. «As it was» brings the whole scene back.

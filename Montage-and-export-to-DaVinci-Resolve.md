@@ -2,6 +2,9 @@
 
 Shot scenes on a timeline: trimming, transitions, your own track and color, then a finished video or a timeline for DaVinci Resolve. Nothing is reshot.
 
+![Montage: the player, the timeline with transitions and sound, the film's color](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/05-montage.png)
+*Montage: the player, the timeline with transitions and sound, the film's color*
+
 10 minutes · no video model: scenes come from the cache · you need a shot video; for the export, DaVinci Resolve
 
 ### 1. Open the montage

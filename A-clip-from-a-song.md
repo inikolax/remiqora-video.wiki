@@ -2,6 +2,9 @@
 
 At the end you will have a clip for your song: scenes cut on the bars, the hero singing their lines, and the song itself as the video's sound.
 
+![A music video's storyboard: the song's parts, the scenes cut to its bars](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/04-music-video.png)
+*A music video's storyboard: the song's parts, the scenes cut to its bars*
+
 About 10 minutes of work plus shooting; the model is LTX 2.3 (it hears the track). You need a song: mp3, wav, m4a, flac or ogg.
 
 ### 1. Upload the song

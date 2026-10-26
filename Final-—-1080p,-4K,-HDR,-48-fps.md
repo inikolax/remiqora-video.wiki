@@ -2,6 +2,9 @@
 
 From a checked draft to a finished video: larger and sharper, upscaled to 1080p or 4K, optionally with HDR10, 48 frames per second and your own track.
 
+![The film: the shot scenes, the output and the player](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/03-film.png)
+*The film: the shot scenes, the output and the player*
+
 An H3 final takes about 4.5 min per 5 s scene, LTX about a minute; upscaling takes 10–15 s per 30 s of video. You need a shot draft; for the output, RTX Video and RIFE in «Tools».
 
 ### 1. Polish the draft

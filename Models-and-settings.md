@@ -2,6 +2,9 @@
 
 The «Models» page in the header. Sections on the left: «H3 video», «Ref2VA», «LTX 2.5», «LTX 2.3», «WAN 2.2 5B» (with the FastWan LoRA), «Krea 2 — pictures», «Writer», «LoRA», «Tools»; a dot shows whether everything is in place, next to it how much disk space it takes. At the top, all models on disk in one bar. Everything is saved at once, no restart needed.
 
+![The Models page: the weights by role, downloads and folders](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/08-models.png)
+*The Models page: the weights by role, downloads and folders*
+
 #### Model card
 
 For a video model: what it can do (sound, lines, faces from a photo, to a track), «5 s scene», how long a draft takes on this machine (measured; until something is shot, an estimate), steps, license. Next to it, «in memory» or «unloaded».

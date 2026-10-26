@@ -2,6 +2,9 @@
 
 #### Player
 
+![The film: the shot scenes, the output and the player](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/03-film.png)
+*The film: the shot scenes, the output and the player*
+
 While shooting, the latest finished scene; afterwards, the whole video. Click a scene below to watch it.
 
 #### Scene strip

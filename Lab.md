@@ -2,6 +2,9 @@
 
 The `/lab` page: one scene by hand, without a storyboard. Handy for trying prompts, start frames, LoRA and models.
 
+![The lab: one scene by hand on any model](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/07-lab.png)
+*The lab: one scene by hand on any model*
+
 #### Model
 
 The button with the model’s name above the frame on the right: who shoots the take — H3, LTX 2.5, LTX 2.3, WAN 2.2 5B or FastWan. The prompt goes out as written: to H3 word for word, to LTX and WAN without H3 marks (the «How to write a prompt» section). The model determines the size, the length (no longer than its limit) and the LoRA list. The model is labeled on the take.

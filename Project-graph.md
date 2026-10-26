@@ -2,6 +2,12 @@
 
 A video built from nodes on a canvas: scenes, photos, LoRA, joins, music and outputs, with any links between them. The graph is for branches and versions: two endings from shared scenes, a short and a long version, a scene that starts from a frame of any other one. For a straight «idea → scenes» video, the storyboard is simpler.
 
+![The graph: heroes, pictures, scenes and the output on one canvas](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/06-graph.png)
+*The graph: heroes, pictures, scenes and the output on one canvas*
+
+![The templates dialog: 16 built-in and your own](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/graph-templates.png)
+*The templates dialog: 16 built-in and your own*
+
 ![Two endings: shared scenes 1 and 2, two different third scenes, two joins and two outputs](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/graph-two-endings.png)
 
 *The «Two endings» template. Pink links: a scene’s last frame goes into the start of the next one; blue links: shot scenes go into the join, the join into the output.*

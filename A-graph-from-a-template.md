@@ -2,6 +2,9 @@
 
 A video assembled from nodes on a canvas: from the idea through the writer to the finished file. At the end, how to do something the storyboard can't: two endings from shared scenes.
 
+![The templates dialog: 16 built-in and your own](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/graph-templates.png)
+*The templates dialog: 16 built-in and your own*
+
 10–15 minutes including shooting three scenes · the writer (LLM) and the graph's video model (H3, LTX or WAN) · nothing to prepare
 
 ### 1. Create a graph from a template

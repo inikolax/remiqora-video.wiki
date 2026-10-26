@@ -2,6 +2,12 @@
 
 Each node does one thing. The header’s color is who does the work, a port’s color is what goes through it; only ports of the same type can be linked («scene» and «video» share one color, blue, but can’t be linked).
 
+![Picture → scene: Krea 2 draws the frame, the scene brings it to life](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/graph-picture-start.png)
+*Picture → scene: Krea 2 draws the frame, the scene brings it to life*
+
+![A clip to your own track: scenes, a join, the track and music before the output](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/graph-music-video.png)
+*A clip to your own track: scenes, a join, the track and music before the output*
+
 model shoots · Writer (LLM) · join, ffmpeg and RTX · Krea 2 draws · clip rebuild · your data
 
 text · look · picture · scene, video · sound · LoRA

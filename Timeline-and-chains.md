@@ -2,6 +2,9 @@
 
 Each strip is a scene, its width follows the scene's length. Scenes of one chain — a new scene and the continuations after it — sit flush, like one continuous shot; there's a gap between chains. Under the strip — a line about the scene under the pointer (or the selected one): time, its chain and the text. In a long video, where scenes are very narrow, numbers and pictures hide: the strip becomes a map — a new scene brighter, continuations dimmer, the selected one white.
 
+![The storyboard: the hero's card, the timeline of chains and the scene cards](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/02-storyboard.png)
+*The storyboard: the hero's card, the timeline of chains and the scene cards*
+
 #### New scene
 
 Shot from text, in its own place; opens a chain. Between chains — an ordinary editing cut.

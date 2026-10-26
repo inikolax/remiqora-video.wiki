@@ -2,6 +2,9 @@
 
 The second switch on the main screen is «Clip». Scenes are cut not by 5 s but by the song's bars, and the Writer writes along its parts.
 
+![A music video's storyboard: the song's parts, the scenes cut to its bars](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/04-music-video.png)
+*A music video's storyboard: the song's parts, the scenes cut to its bars*
+
 #### Song
 
 An uploaded song is analyzed right away (about a second): tempo, bars, parts — quiet (intro, verse, break) and loud (drop, chorus). On the waveform the loud parts are highlighted, the chorus with a pink line on top, the sung lines with marks below. A click on the waveform starts the clip from the nearest bar. A song is stored once, however many clips you make from it.

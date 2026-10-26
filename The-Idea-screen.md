@@ -2,6 +2,9 @@
 
 #### Idea
 
+![The idea screen: the writer, the length, the frame and the videos made so far](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/01-idea.png)
+*The idea screen: the writer, the length, the frame and the videos made so far*
+
 In your own words: who, where, what happens and how it ends. The Writer holds on to concrete details — the place, the time of day, the clothes, a gesture at the end.
 
 > **✗ Worse:** A girl takes an evening walk.
