@@ -1,0 +1,1 @@
+Built from the app's help · Собрано из справки приложения — [Remiqora Video](https://github.com/inikolax/remiqora-video) 0.1.0 (f96dc8e). The help lives in the app; this wiki is rebuilt with every release.
