@@ -44,10 +44,10 @@
 
 **Storyboard**
 
-- [Hero, style and Ref2VA](Hero%2C-style-and-Ref2VA)
-- [Timeline and chains](Timeline-and-chains)
-- [Scene cards](Scene-cards)
-- [Scene inspector](Scene-inspector)
+- [Heroes: casting, style and Ref2VA](Heroes-%E2%80%94-casting%2C-style-and-Ref2VA)
+- [Screen, episodes and chains](Screen%2C-episodes-and-chains)
+- [Cards and what to do with scenes](Cards-and-what-to-do-with-scenes)
+- [Scene panel](Scene-panel)
 - [The «check» mark](The-check-mark)
 - [Graph](Graph)
 
@@ -118,10 +118,10 @@
 
 **Раскадровка**
 
-- [Герой, стиль и Ref2VA](%D0%93%D0%B5%D1%80%D0%BE%D0%B9%2C-%D1%81%D1%82%D0%B8%D0%BB%D1%8C-%D0%B8-Ref2VA)
-- [Таймлайн и цепочки](%D0%A2%D0%B0%D0%B9%D0%BC%D0%BB%D0%B0%D0%B9%D0%BD-%D0%B8-%D1%86%D0%B5%D0%BF%D0%BE%D1%87%D0%BA%D0%B8)
-- [Карточки сцен](%D0%9A%D0%B0%D1%80%D1%82%D0%BE%D1%87%D0%BA%D0%B8-%D1%81%D1%86%D0%B5%D0%BD)
-- [Инспектор сцены](%D0%98%D0%BD%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%BE%D1%80-%D1%81%D1%86%D0%B5%D0%BD%D1%8B)
+- [Герои: кастинг, стиль и Ref2VA](%D0%93%D0%B5%D1%80%D0%BE%D0%B8-%E2%80%94-%D0%BA%D0%B0%D1%81%D1%82%D0%B8%D0%BD%D0%B3%2C-%D1%81%D1%82%D0%B8%D0%BB%D1%8C-%D0%B8-Ref2VA)
+- [Экран, эпизоды и цепочки](%D0%AD%D0%BA%D1%80%D0%B0%D0%BD%2C-%D1%8D%D0%BF%D0%B8%D0%B7%D0%BE%D0%B4%D1%8B-%D0%B8-%D1%86%D0%B5%D0%BF%D0%BE%D1%87%D0%BA%D0%B8)
+- [Карточки и действия со сценами](%D0%9A%D0%B0%D1%80%D1%82%D0%BE%D1%87%D0%BA%D0%B8-%D0%B8-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F-%D1%81%D0%BE-%D1%81%D1%86%D0%B5%D0%BD%D0%B0%D0%BC%D0%B8)
+- [Панель сцены](%D0%9F%D0%B0%D0%BD%D0%B5%D0%BB%D1%8C-%D1%81%D1%86%D0%B5%D0%BD%D1%8B)
 - [Пометка «проверь»](%D0%9F%D0%BE%D0%BC%D0%B5%D1%82%D0%BA%D0%B0-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D1%8C)
 - [Граф](%D0%93%D1%80%D0%B0%D1%84)
 

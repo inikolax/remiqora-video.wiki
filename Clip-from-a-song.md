@@ -7,7 +7,7 @@ The second switch on the main screen is «Clip». Scenes are cut not by 5 s but 
 
 #### Song
 
-An uploaded song is analyzed right away (about a second): tempo, bars, parts — quiet (intro, verse, break) and loud (drop, chorus). On the waveform the loud parts are highlighted, the chorus with a pink line on top, the sung lines with marks below. A click on the waveform starts the clip from the nearest bar. A song is stored once, however many clips you make from it.
+An uploaded song is analyzed right away (about a second): tempo, bars, parts — quiet (intro, verse, break) and loud (drop, chorus). On the waveform the loud parts are highlighted, the chorus with a pink line on top, the sung lines with marks below. A click on the waveform starts the clip from the nearest bar. «Listen» next to the name plays the stretch the clip takes — a white mark runs along the waveform; while it plays, a click inside the frame seeks there, and outside it moves the clip start to that bar; «Stop» stops it. A song is stored once, however many clips you make from it.
 
 #### Lyrics
 
@@ -15,11 +15,11 @@ Recognized from the song itself: the voice is separated (Demucs), the words are 
 
 #### Scenes by bars
 
-Each part of the song is a cut. Within a part, scenes run for whole bars: about 3 s in a loud part, twice that in a quiet one; no shorter than 1.5 s and no longer than 8 s (and no longer than the model shoots: 5 s for WAN). A scene is shot a little longer — up to the model's frame-grid step — and in the montage is cut exactly to its bar.
+Each part of the song is a cut. Within a part, scenes run for whole bars: about 3 s in a loud part, twice that in a quiet one; no shorter than 1.5 s and no longer than 8 s (and no longer than the model shoots: 5 s for WAN). A scene is shot a little longer — up to the model's frame-grid step — and in the montage is cut exactly to its bar. In clips made since 30.10.2026 a scene from a first frame is also shot 8 frames before its bar (to the track — from that same place of the song), and those frames are cut: the first frames of such a scene are an almost still picture, and every cut showed «a photo, then it moves».
 
 #### Scene types
 
-**Singing** — the hero sings, face close-up; only where the voice is heard, and the line is the words sung in those seconds (delivery «sings»). **Performance** — movement to the music. **Insert** — a detail without a face: hands, light, smoke, fabric.
+**Singing** — the hero sings, face close-up; only where the voice is heard, and the line is the words sung in those seconds (delivery «sings»). **Performance** — movement to the music. **Insert** — a detail without a face: hands, light, smoke, fabric. In singing and performance the hands stay empty and below the shoulders: no waving, no arms above the head, nothing in the hands, no spinning — the video models smear the hands and what they hold. The movement is a sway, a turn of the head, the shoulders, the hair in the wind, a step toward the camera; a scene with such hands goes back to the writer to fix.
 
 #### Clip idea
 
@@ -33,9 +33,13 @@ Buttons under the waveform: «30 s», «45 s», «1 min», «1.5 min», «Whole 
 
 As on the Idea screen: one hero, several or no people.
 
-#### Singer's photo
+#### What the writer writes
 
-Optional: from the photo the Writer describes the hero's look, the same in every scene. Without a photo, once the script is ready, Krea 2 draws the singer from the Writer's description, and the singing scenes start from that face — LTX without a picture doesn't keep a face from scene to scene. With «No people» there is no such field.
+**The hero's look**: «Writer» invents it, «I'll describe it» is your text (and the hero's gender) that the Writer only translates for the model, «From a photo» — the Writer describes the look from the singer's photo, and the singing scenes start from that face. **The clip's story**: «Writer» invents a story over the song's parts, «My idea as it is» takes your idea with nothing invented (then the idea is needed). **Scene texts**: «All» — the Writer writes the whole clip at once; «Only the empty ones» and «None: a skeleton» — the Writer isn't started, the clip's skeleton opens. Everything written can be edited in each scene later.
+
+#### The clip's skeleton
+
+On the storyboard, «Show» → «Skeleton» (a clip with no written scenes opens in it by itself): every scene along the song — its time, part, the words sung in it, its type and who wrote it («you», «writer», «empty»). Your own text makes a scene yours and pins it: the Writer won't rewrite it, only turns your words into the prompt. A type picked here stays yours too. «Write the rest» — the Writer writes the empty scenes leaning on yours, the first time also the story, the hero and the style.
 
 #### Frame
 
@@ -43,7 +47,7 @@ Optional: from the photo the Writer describes the hero's look, the same in every
 
 #### Write the clip
 
-Creates the clip and starts the Writer; the estimate next to the button is 10 s plus 4 s per scene, plus 40 s if the lyrics aren't recognized yet. The storyboard opens right away.
+Creates the clip and starts the Writer (or, with «Only the empty ones» and «None», opens the skeleton right away); the estimate goes by the Writer's speed on this computer, plus 40 s if the lyrics aren't recognized yet. The storyboard opens right away.
 
 #### Model
 

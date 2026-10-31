@@ -48,4 +48,4 @@ Graph: on the home screen «Graph» → «Choose a template» → «Picture → 
 
 > 💡 The photo sets the first frame, the prompt sets what comes next. Don't describe another place or other clothes in the idea: the model will drift from the picture toward the text.
 
-Next: [The «Idea» screen](The-Idea-screen) · [Scene inspector](Scene-inspector) · [Your own hero](Your-own-hero-%E2%80%94-photo%2C-look%2C-voice) · [Graph nodes](Graph-nodes)
+Next: [The «Idea» screen](The-Idea-screen) · [Scene inspector](Scene-panel) · [Your own hero](Your-own-hero-%E2%80%94-photo%2C-look%2C-voice) · [Graph nodes](Graph-nodes)

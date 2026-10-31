@@ -44,4 +44,4 @@ In the shooting panel, «Model»: LTX 2.5 is fast and has the sounds of the plac
 
 > 💡 In a landscape the camera is the main movement: «a slow fly-forward between the trunks», «rising above the forest». In the inspector, «Camera»: «Orbit», «Pan», «Camera rise».
 
-Next: [Timeline and chains](Timeline-and-chains) · [Hero, style and Ref2VA](Hero%2C-style-and-Ref2VA) · [Video models](Video-models-%E2%80%94-H3%2C-LTX%2C-WAN) · [Final](Final-%E2%80%94-1080p%2C-4K%2C-HDR%2C-48-fps)
+Next: [Timeline and chains](Screen%2C-episodes-and-chains) · [Hero, style and Ref2VA](Heroes-%E2%80%94-casting%2C-style-and-Ref2VA) · [Video models](Video-models-%E2%80%94-H3%2C-LTX%2C-WAN) · [Final](Final-%E2%80%94-1080p%2C-4K%2C-HDR%2C-48-fps)

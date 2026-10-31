@@ -4,7 +4,7 @@ A prompt is easiest to write in parts, each as its own paragraph, in the same or
 
 #### Starting from a frame
 
-Only if the scene starts from a ready picture: a continuation from the last frame, or a photo. The first line is `Continue seamlessly from <Picture 1>.` Then, briefly, the same place and the same hero as in the picture, and above all what starts now. A new scene from text doesn't need this line.
+Only if the scene starts from a ready picture: a continuation from the last frame, or a photo. The first line is `Continue seamlessly from <Picture 1>.` Then what starts now. Don't describe the place, the people and the light again: the picture sets them, and a description that differs from it (another place, another framing) leads to another scene. The line `Everything stays as in the picture: the same people, place, light, colours and framing.` is enough instead. A new scene from text doesn't need the «Continue seamlessly» line.
 
 #### Style
 

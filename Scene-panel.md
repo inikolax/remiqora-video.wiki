@@ -1,12 +1,18 @@
-*Storyboard · [Русский](%D0%98%D0%BD%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%BE%D1%80-%D1%81%D1%86%D0%B5%D0%BD%D1%8B) · [Contents](Home)*
+*Storyboard · [Русский](%D0%9F%D0%B0%D0%BD%D0%B5%D0%BB%D1%8C-%D1%81%D1%86%D0%B5%D0%BD%D1%8B) · [Contents](Home)*
+
+On the right, for the selected scene. On top — its number big, its time and kind (new or a continuation), ← → to the scenes beside it and ⤢ — «Scene in detail» on the whole page. Under them «What happens» is always in sight. The rest is in tabs: «Start» — what the scene starts from, its first and last frame; «Scene» — camera, shot, length, cuts inside the scene and «Update the story»; «Shooting» — the model, faces after the shot, the scene's LoRA, the prompt for the model and the graph for ComfyUI; «Lines» — who is in the scene and what they say; «Takes». The open tab stays as you select another scene. At the bottom, always — «Another take», «Pin» and the bin. On «Scene in detail» the same fields go one under another, without tabs.
 
 #### What happens
 
 The scene in your words. If you change it, «Update prompt from text» appears: the Writer rewrites the English to match your text and leaves your text as it is.
 
+#### Who wrote it
+
+Under the text: «you» — the scene is yours, «writer» — the Writer's, «empty» — not written yet. Your scene pins itself: the Writer leaves it alone when it rewrites other scenes («Update the story», «Write the rest»). «In my own words» puts the cursor in the text — write it yourself. «Rewrite» hands the scene to the Writer: it writes it anew and the lock comes off.
+
 #### Camera
 
-Static, push in, pull out, side tracking, camera backing away in front of the hero, following from behind, orbit, pan, rise. Calm movements are more reliable; a static camera is gentlest on the face.
+Static, push in, pull out, side tracking, camera backing away in front of the hero, following from behind, orbit, pan, rise, handheld close to the face. Calm movements are more reliable; a static camera is gentlest on the face. «Handheld» is for an LTX singing scene from its first frame: with a static camera it comes out almost a still. In new clips the singing scenes in close-up and medium shot get it themselves.
 
 #### Shot
 
@@ -26,7 +32,11 @@ Which model shoots the scene and its continuations: «same as the video» or its
 
 #### First frame
 
-On a new scene. «Start from photo» — the scene starts from your picture, the scene's model brings it to life; «From hero photo» — from the picture on the Idea screen. Then be sure to press **«Rewrite for photo»**: the Writer looks at the picture and writes the scene from it.
+On a new scene. «Draw a frame» — FLUX.2 Klein draws the first frame itself: the hero from their photo (face, hair, clothes) in the scene's place, with the scene's framing and first action, about 5 s; the face on the frame is checked against the photo, a miss tries another seed, and when the third one fails too a warning sits under the frame — «Redraw the frame» draws again. The Writer already "sees" such a frame — no rewrite needed. «Start from photo» — the scene starts from your picture, the scene's model brings it to life; «From hero photo» — from the picture on the Idea screen. Then be sure to press **«Rewrite for photo»**: the Writer looks at the picture and writes the scene from it.
+
+Who is in the frame
+
+Above the first frame, for drawing it. «As the scene says» — the ones the scene's text names, with the faces from their photos. You can pick the heroes yourself (several, by clicks) or «Nobody»: then only the place and what goes on in it is drawn, without people, faces or hands — leaves in the forest, say, even when the scene's English prompt still has the heroine. A drawn frame doesn't change — click «Another version».
 
 > **✗ Worse:** Uploaded a photo of a lavender field and shot right away. The text had a meadow under clouds — the model drifted from the photo to the text, and the face changed.
 >
@@ -98,7 +108,7 @@ The first line is needed only by a continuation or a scene from a photo: that's 
 
 #### Takes
 
-«Another take» shoots this scene again with a new seed — now, on its own (a separate job in the queue); earlier takes remain. The thumbnails are all the scene's takes: a click chooses which one goes into the video and into the continuations after it (their frame changes — they'll be reshot on «Shoot video»); × removes a take from the list, the file stays in the cache and comes back if that seed is chosen again. A continuation needs the shot frame of the scene it starts from to get a take. The card says «take 2/3». In the montage a clip can use another take without touching the storyboard.
+The «Takes» tab. «Another take» (at the bottom of the panel) shoots this scene again with a new seed — now, on its own (a separate job in the queue); earlier takes remain. The thumbnails are all the scene's takes: a click chooses which one goes into the video and into the continuations after it (their frame changes — they'll be reshot on «Shoot video»); × removes a take from the list, the file stays in the cache and comes back if that seed is chosen again. A continuation needs the shot frame of the scene it starts from to get a take. The card says «take 2/3». In the montage a clip can use another take without touching the storyboard.
 
 #### Scene LoRA
 
@@ -106,4 +116,4 @@ The first line is needed only by a continuation or a scene from a photo: that's 
 
 #### Pin, Delete scene
 
-The lock and deletion; the other scenes' times are recalculated.
+At the bottom of the panel, next to «Another take»: the lock and the bin; the other scenes' times are recalculated.

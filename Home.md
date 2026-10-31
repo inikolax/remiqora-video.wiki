@@ -47,10 +47,10 @@ Start with one video taken apart from idea to film: **[From idea to video](From-
 
 ### Storyboard
 
-- [Hero, style and Ref2VA](Hero%2C-style-and-Ref2VA)
-- [Timeline and chains](Timeline-and-chains)
-- [Scene cards](Scene-cards)
-- [Scene inspector](Scene-inspector)
+- [Heroes: casting, style and Ref2VA](Heroes-%E2%80%94-casting%2C-style-and-Ref2VA)
+- [Screen, episodes and chains](Screen%2C-episodes-and-chains)
+- [Cards and what to do with scenes](Cards-and-what-to-do-with-scenes)
+- [Scene panel](Scene-panel)
 - [The «check» mark](The-check-mark)
 - [Graph](Graph)
 

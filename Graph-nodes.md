@@ -8,7 +8,7 @@ Each node does one thing. The header’s color is who does the work, a port’s 
 ![A clip to your own track: scenes, a join, the track and music before the output](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/graph-music-video.png)
 *A clip to your own track: scenes, a join, the track and music before the output*
 
-model shoots · Writer (LLM) · join, ffmpeg and RTX · Krea 2 draws · clip rebuild · your data
+model shoots · Writer (LLM) · join, ffmpeg and RTX · Krea 2 draws · clip rebuild · Krea 2 and LTX 2.3 fix faces · your data
 
 text · look · picture · scene, video · sound · LoRA
 
@@ -63,12 +63,26 @@ Your picture from disk.
 *Inputs*
 
 - `text` — what to draw, from a «Prompt» or an «Idea»
+- `refs` — FLUX.2 Klein only: a photo, a hero or another picture (up to three); Krea 2 has no such input
 
 *Outputs*
 
 - `picture` — the drawn frame, into a Scene’s «start»
 
-Krea 2 draws a picture from the prompt at the video’s frame size, on the same worker as the video, in about 3.5 s (the first one after video takes about 10 s). You can add a Krea LoRA with a strength.
+Draws a frame for a Scene’s «start». The model is set in the «Who draws» field.
+
+- **Krea 2**From the prompt alone, at the video’s final frame size (a draft scene takes it scaled down). About 3.5 s (the first picture after video about 10 s). A Krea LoRA with a strength can be added.
+
+- **FLUX.2 Klein**From the prompt, from the pictures on the «refs» input, or from both, about 4 s:
+
+  - without references — a picture from the text;
+  - with references — the same face, hair and clothes in a new place and angle;
+  - an edit of the picture itself: «replace the background with a beach, the rest the same» — the translator keeps the reference’s frame;
+  - with no prompt — a new photo of the person in the first reference.
+
+  In the prompt the references are «the first image», «the second image». Its own LoRA comes from the folder in «Models and settings» → FLUX.2 Klein.
+
+A prompt that feeds both a Scene and a Picture is translated twice: for the scene in the video model’s form, for the picture as a still for its model (the Prompt’s «For the picture» field).
 
 #### Scene
 
@@ -87,7 +101,14 @@ Krea 2 draws a picture from the prompt at the video’s frame size, on the same 
 - `frame` — the last frame, into the «start» of the next scene
 - `scene` — the shot clip, into a Join, a Montage, a Frame, a Scene sound or «Video → video»
 
-Shot by the graph’s model: H3 3–15 s, LTX up to 10 s, WAN 5 s without sound (5 by default). Without a «start» it is shot from the prompt alone, with a «start» from the picture, with an «end» it arrives at the picture. **From a sample**: a LoRA that reads a sample goes into the «LoRA» input (in the «LoRA» node, the «From a sample» group), and the scene is shot by that LoRA’s model: IC-LoRA (Alpha-Gen, 3DREAL, CrossView, upscale) and H3’s Ref2VA LoRA remake the clip from the «scene» input, LTX 2.3’s ID-LoRA shoots a talking hero, the face from «start», the voice from a piece of a «Track» in the «voice» input (from which second and how long is in the scene panel, 5 s is best), the prompt in [VISUAL] / [SPEECH] / [SOUNDS] or plain text with lines. WeSpeaker measures how close the voice is to the sample: «sounds like it» from 0.6, «doesn’t» below 0.4, «partly» in between; a sample with music lowers the score. The shot clip is checked as in the storyboard: «In the clip: …» in the panel and a badge on the node. Takes, continuations and montage work as for any scene.
+Shot by the graph’s model: H3 3–15 s, LTX up to 10 s, WAN 5 s without sound; 5 s by default. Without a «start» it is shot from the prompt alone, with a «start» from the picture, with an «end» it arrives at the picture.
+
+**From a sample.** A LoRA that reads a sample goes into the «LoRA» input (in the «LoRA» node, the «From a sample» group), and the scene is shot by that LoRA’s model:
+
+- **IC-LoRA and H3’s Ref2VA LoRA**Remake the clip from the «scene» input: Alpha-Gen, 3DREAL, CrossView, upscale.
+- **LTX 2.3’s ID-LoRA**Shoots a talking hero: the face from «start», the voice from a piece of a «Track» in the «voice» input (from which second and how long is in the scene panel, 5 s is best). The prompt is in [VISUAL] / [SPEECH] / [SOUNDS] or plain text with lines. WeSpeaker measures how close the voice is to the sample: «sounds like it» from 0.6, «doesn’t» below 0.4, «partly» in between; music in the sample lowers the score.
+
+The shot clip is checked as in the storyboard: «In the clip: …» in the panel and a badge on the node. Takes, continuations and montage work as for any scene.
 
 #### Video → video
 
@@ -102,7 +123,33 @@ Shot by the graph’s model: H3 3–15 s, LTX up to 10 s, WAN 5 s without sound 
 
 - `scene` — the remade clip, into a Join, a Montage, a Frame or the next «Video → video»
 
-The clip again, through a LoRA that reads the clip itself: IC-LoRA for LTX 2.5 (Alpha-Gen removes the background, Restore, Deblur…), IC-LoRA for LTX 2.3 (3DREAL turns a 3D render photorealistic, CrossView gives another camera position, upscalers make the clip bigger) or a Ref2VA LoRA for H3 (Character-Swap replaces the hero with the character from the picture). The LoRA is chosen in the node; how to run it comes from its profile: whether it needs a prompt and what word the prompt starts with, one or two stages, how many frames at a time, how many times bigger the result is than the clip. Alpha-Gen gives a mask and a clip with a transparent background; in the node panel it downloads for editing (MOV ProRes 4444: DaVinci, Premiere) and for the web (WebM: browsers, OBS). A regular player doesn’t show transparency and plays the whole clip. A clip longer than the LoRA takes at once goes in pieces. Your own profile for a LoRA is a &lt;name&gt;.v2v.json file next to it. Such LoRA don’t go into scenes: there they give a flat picture.
+The clip again, through a LoRA that reads the clip itself. The LoRA is chosen in the node:
+
+- **IC-LoRA for LTX 2.5**Alpha-Gen removes the background, Restore, Deblur…
+- **IC-LoRA for LTX 2.3**3DREAL turns a 3D render photorealistic, CrossView gives another camera position, upscalers make the clip bigger.
+- **Ref2VA for H3**Character-Swap replaces the hero with the character from the picture.
+
+**Transparent background.** Alpha-Gen gives a mask and a clip with a transparent background. In the node panel it downloads for editing (MOV ProRes 4444: DaVinci, Premiere) and for the web (WebM: browsers, OBS). A regular player doesn’t show transparency and plays the whole clip.
+
+How to run a LoRA comes from its profile: whether it needs a prompt and what word the prompt starts with, one or two stages, how many frames at a time, how many times bigger the result is than the clip. Your own profile is a &lt;name&gt;.v2v.json file next to the LoRA. A clip longer than the LoRA takes at once goes in pieces. Such LoRA don’t go into scenes: there they give a flat picture.
+
+#### Faces
+
+*Inputs*
+
+- `scene` — the shot clip, from a Scene or «Video → video»
+- `prompt` — who is in the frame: the hero’s look in English, from a «Prompt» or typed in the panel
+
+*Outputs*
+
+- `scene` — the clip with its faces fixed, into a Join, a Montage or further on
+
+Small, far faces in a shot scene made sharp and steady from frame to frame. About 2 min per 5 s scene, both models loading included. No faces in the clip: a copy of the clip and a note.
+
+- **Which faces**By the face’s width in the frame: «far» (the default) are fixed fully up to 7 % of the frame’s width and fade out by 9 %; «very far» 4–6 %, «far and medium» 10–12 %, «all». A large face is left alone: the model draws it worse than it was shot.
+- **Who is in the frame**The hero’s look, as the Writer has it. With it the models draw the hero, not someone alike: without a description and with a strong redraw the face became a stranger’s.
+
+The face is tracked frame by frame (YuNet), a 512×512 square around it. Anchor frames every 16 frames are enhanced by Krea 2 (img2img, denoise 0.3), the whole crop goes through LTX 2.3 with little noise (σ 0.72, 2 steps, the anchors as guides) and is blended back under a soft oval with the colour shifted towards the original.
 
 #### Frame
 

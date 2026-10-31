@@ -11,7 +11,7 @@ Drag a clip’s left edge to trim the scene’s start, its right edge to trim th
 
 #### Screen
 
-Like an editing program, all in one window: at the top, the project bar — the length, whether the montage is saved and whether the video is built from it, the «Build video» button; below it, the player above the timeline, and at the side the panel, a full-height column. The border above the timeline can be dragged to make the player bigger or smaller (a double click restores it). The panel moves by its handle, as on other screens: right, left or as a window.
+Like an editing program, all in one window: at the top, the project bar — the length, whether the montage is saved and whether the video is built from it, one main button: «Build video», or «Open the video» once the video is built from this montage; below it, the player above the timeline, and at the side the panel, a full-height column in four tabs: «Clip», «Color», «Sound», «Output». The selection opens its own: a clip, a seam or a piece «Over» opens «Clip», a sound or the track opens «Sound»; a clip picked while «Color» is open stays on «Color» — it is the one being colored. Empty «Over», «Music» and «Sounds» lanes are a thin line with their «+». The border above the timeline can be dragged to make the player bigger or smaller (a double click restores it). The panel moves by its handle, as on other screens: right, left or as a window.
 
 #### Cuts
 
@@ -61,9 +61,13 @@ In the same place: every cut moves to the track’s beat before it, a clip gets 
 
 The «Sounds» track holds your files (mp3, wav, m4a, flac, ogg): «+ Sound» puts a file at the playhead. A sound can be dragged along the track, its edges trim its start and end; the panel has the second of the video it starts at, volume, fade-in, fade-out, copy. Sounds play over the scene sound and the track; the files are kept in the project’s `sounds` folder.
 
+#### Over
+
+The «Over» lane above the video: a piece of the shot of any scene of the video (any shot take of it) covers the picture on its stretch, while the sound, the video’s length and the cuts stay as they were — an insert, another take over, a cutaway without changing the montage. «+ Over» puts a piece of the scene under the playhead at the playhead — another take of it if one is shot; the panel picks the scene, the take, the second of the video and the piece of the shot. Drag it along the lane (the magnet snaps it to beats), its edges trim it. The video’s color goes over it too; in DaVinci it goes to track V2 without sound.
+
 #### Video color
 
-In the montage panel (nothing selected), one color for all scenes: «As shot», «Film», «Warm», «Cool», «Teal and orange», «Black and white» or your own LUT, «Load LUT (.cube)». **Match scenes’ color**: each clip is pulled 60 % toward the video’s average color and contrast, so scenes from different models and takes stop jumping in color. You see it in the built video; the preview shows it as shot. No frames are added or lost, the cuts stay in place.
+The «Color» tab of the montage panel: at the top the look, one color for all scenes: «As shot», «Film», «Warm», «Cool», «Teal and orange», «Black and white» or your own LUT, «Load LUT (.cube)». **Match scenes’ color**: each clip is pulled 60 % toward the video’s average color and contrast, so scenes from different models and takes stop jumping in color. You see it in the built video; the preview shows it as shot. No frames are added or lost, the cuts stay in place. Below: **LUT strength** (your table only part of the way: 50 % is halfway), **Vignette** (darker towards the corners) and **Film grain** (new in every frame; still in the preview), over the whole video. **Before / after**: hold the button and the player shows the video as shot, without any color; let go and the color is back.
 
 #### Player
 

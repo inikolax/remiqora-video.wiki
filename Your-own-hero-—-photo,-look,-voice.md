@@ -48,4 +48,4 @@ A video in «Several» mode on the home screen: in «Edit», «Add hero» (up to
 
 > 💡 The more distinctive features in the look, the less the face changes between scenes: «27 years old, dark chin-length bob, olive skin, a mole on the left cheek», not «a woman with brown hair».
 
-Next: [Hero, style and Ref2VA](Hero%2C-style-and-Ref2VA) · [Scene inspector](Scene-inspector) · [Video models](Video-models-%E2%80%94-H3%2C-LTX%2C-WAN)
+Next: [Hero, style and Ref2VA](Heroes-%E2%80%94-casting%2C-style-and-Ref2VA) · [Scene inspector](Scene-panel) · [Video models](Video-models-%E2%80%94-H3%2C-LTX%2C-WAN)

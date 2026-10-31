@@ -50,4 +50,4 @@ If a scene has several takes, the clip panel in the montage has «Take»: the cl
 
 > 💡 Editing the hero's look, the style, the model, the quality or the video's LoRA reshoots the whole video, not one scene. To fix one scene, change the fields in its own inspector.
 
-Next: [Scene inspector](Scene-inspector) · [The «check» mark](The-check-mark) · [Cache and time](Cache-and-time) · [Montage](Montage-and-export-to-DaVinci-Resolve)
+Next: [Scene inspector](Scene-panel) · [The «check» mark](The-check-mark) · [Cache and time](Cache-and-time) · [Montage](Montage-and-export-to-DaVinci-Resolve)
