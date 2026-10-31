@@ -9,7 +9,7 @@
 
 ### 1. Положите файл в папку модели
 
-У каждой модели свои папки, LoRA одной к другой не подходит. По умолчанию: H3 — `E:\ai\models\loras\minimaxH3`, LTX 2.3 — `E:\ai\models\ltx\loras` и `ltx\ic-loras`, LTX 2.5 — `E:\ai\models\loras\ltx25`, WAN и FastWan — `E:\ai\models\loras\wan5b`, Krea — `E:\ai\models\loras\krea2`. Файл появится в списках сам, перезапуск не нужен.
+У каждой модели свои папки, LoRA одной к другой не подходит. По умолчанию: H3 — `models\loras\h3`, LTX 2.3 — `models\loras\ltx23`, LTX 2.5 — `models\loras\ltx25`, WAN и FastWan — `models\loras\wan5b`, Krea — `models\loras\krea2`. Файл появится в списках сам, перезапуск не нужен.
 
 *В .env это LORA\_DIRS, LTX23\_LORA\_DIRS, LTX25\_LORA\_DIRS, WAN\_LORA\_DIRS, KREA\_LORA\_DIRS.*
 

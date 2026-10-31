@@ -9,7 +9,7 @@ At the end the video is shot with your LoRA, you know what happens when you chan
 
 ### 1. Put the file into the model's folder
 
-Each model has its own folders; one model's LoRA doesn't fit another. By default: H3 — `E:\ai\models\loras\minimaxH3`, LTX 2.3 — `E:\ai\models\ltx\loras` and `ltx\ic-loras`, LTX 2.5 — `E:\ai\models\loras\ltx25`, WAN and FastWan — `E:\ai\models\loras\wan5b`, Krea — `E:\ai\models\loras\krea2`. The file shows up in the lists by itself; no restart needed.
+Each model has its own folders; one model's LoRA doesn't fit another. By default: H3 — `models\loras\h3`, LTX 2.3 — `models\loras\ltx23`, LTX 2.5 — `models\loras\ltx25`, WAN and FastWan — `models\loras\wan5b`, Krea — `models\loras\krea2`. The file shows up in the lists by itself; no restart needed.
 
 *In .env these are LORA\_DIRS, LTX23\_LORA\_DIRS, LTX25\_LORA\_DIRS, WAN\_LORA\_DIRS, KREA\_LORA\_DIRS.*
 

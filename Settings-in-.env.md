@@ -4,7 +4,7 @@ The `.env` file in the program folder (the sample is `.env.example`). All values
 
 #### H3\_MODEL\_ROOTS
 
-Folders with the weights of all worker models — H3, LTX, WAN, Krea (separated by ;): `diffusion_models`, `text_encoders`, `vae`, `loras`, `checkpoints`, `latent_upscale_models` are looked up in them. Default `E:\ai\models\comfyui`. The name dates from when there was only one model.
+Folders with the weights of all worker models — H3, LTX, WAN, Krea (separated by ;): `diffusion_models`, `text_encoders`, `vae`, `loras`, `checkpoints`, `latent_upscale_models` are looked up in them. Default: `models` in the app's folder; the installer writes the folder chosen at install into `.env`. The name dates from when there was only one model.
 
 #### COMFY\_DIR, COMFY\_PYTHON
 
@@ -40,7 +40,7 @@ Folders with LoRA for H3 (separated by ;), default `loras\h3` inside the models 
 
 #### LTX23\_LORA\_DIRS, LTX25\_LORA\_DIRS, WAN\_LORA\_DIRS, KREA\_LORA\_DIRS
 
-Each model’s own LoRA folders (separated by ;). Defaults: LTX 2.3 `E:\ai\models\ltx\loras;E:\ai\models\ltx\ic-loras`, LTX 2.5 `E:\ai\models\loras\ltx25`, WAN and FastWan `E:\ai\models\loras\wan5b`, Krea `E:\ai\models\loras\krea2`.
+Each model’s own LoRA folders (separated by ;). Defaults: LTX 2.3 `models\loras\ltx23`, LTX 2.5 `models\loras\ltx25`, WAN and FastWan `models\loras\wan5b`, Krea `models\loras\krea2`.
 
 #### LLAMA\_SERVER\_BIN, LLM\_DIRS, LLM\_MODEL, LLM\_PORT, LLM\_CTX
 

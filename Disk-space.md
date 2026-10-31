@@ -46,7 +46,7 @@ Lab takes live in the program's `outputs` folder, separate from videos. Under a 
 
 ### 7. Remove unneeded weights
 
-Video model and Krea weights live in the `H3_MODEL_ROOTS` folders (by default `E:\ai\models\comfyui`), Ref2VA in `E:\ai\models\video`, LoRAs in each model's folders, the writer (GGUF) in the `LLM_DIRS` folders. In a model's section, a file has «Remove»: it goes to the Windows Recycle Bin. The model selected in the settings can't be removed, nor can anything during shooting.
+Video model and Krea weights live in the `H3_MODEL_ROOTS` folders (by default `models` in the app's folder), Ref2VA there too, LoRAs in each model's folders, the writer (GGUF) in the `LLM_DIRS` folders. In a model's section, a file has «Remove»: it goes to the Windows Recycle Bin. The model selected in the settings can't be removed, nor can anything during shooting.
 
 *Without weights a model is marked «no weights»; «Download» brings the file back from Hugging Face.*
 
