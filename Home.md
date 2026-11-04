@@ -42,8 +42,9 @@ Start with one video taken apart from idea to film: **[From idea to video](From-
 
 ### Idea
 
-- [The «Idea» screen](The-Idea-screen)
+- [Home: «What are we shooting?»](Home-%E2%80%94-What-are-we-shooting)
 - [Clip from a song](Clip-from-a-song)
+- [Make the video](Make-the-video)
 
 ### Storyboard
 
@@ -71,4 +72,5 @@ Start with one video taken apart from idea to film: **[From idea to video](From-
 
 - [Lab](Lab)
 - [Models and settings](Models-and-settings)
+- [Where the models run: the cloud](Where-the-models-run-%E2%80%94-the-cloud)
 - [Settings in .env](Settings-in-.env)

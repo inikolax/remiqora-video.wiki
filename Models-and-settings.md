@@ -23,7 +23,7 @@ Files download in the background one at a time. «Stop» keeps what’s download
 
 #### Writer
 
-The default model, context, GGUF folders and download by Hugging Face link.
+The writer's model is chosen here (there is no picker in the header; its name is shown in the footer), and so are the context, GGUF folders and download by Hugging Face link.
 
 #### Krea 2 — pictures
 

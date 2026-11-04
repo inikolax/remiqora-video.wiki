@@ -34,13 +34,13 @@ Which model shoots the scene and its continuations: «same as the video» or its
 
 On a new scene. «Draw a frame» — FLUX.2 Klein draws the first frame itself: the hero from their photo (face, hair, clothes) in the scene's place, with the scene's framing and first action, about 5 s; the face on the frame is checked against the photo, a miss tries another seed, and when the third one fails too a warning sits under the frame — «Redraw the frame» draws again. The Writer already "sees" such a frame — no rewrite needed. «Start from photo» — the scene starts from your picture, the scene's model brings it to life; «From hero photo» — from the picture on the Idea screen. Then be sure to press **«Rewrite for photo»**: the Writer looks at the picture and writes the scene from it.
 
-Who is in the frame
-
-Above the first frame, for drawing it. «As the scene says» — the ones the scene's text names, with the faces from their photos. You can pick the heroes yourself (several, by clicks) or «Nobody»: then only the place and what goes on in it is drawn, without people, faces or hands — leaves in the forest, say, even when the scene's English prompt still has the heroine. A drawn frame doesn't change — click «Another version».
-
 > **✗ Worse:** Uploaded a photo of a lavender field and shot right away. The text had a meadow under clouds — the model drifted from the photo to the text, and the face changed.
 >
 > **✓ Better:** Uploaded the photo → «Rewrite for photo» → the scene starts in the same field, in the same pose.
+
+#### Who is in the frame
+
+Above the first frame, for drawing it. «As the scene says» — the ones the scene's text names, with the faces from their photos. You can pick the heroes yourself (several, by clicks) or «Nobody»: then only the place and what goes on in it is drawn, without people, faces or hands — leaves in the forest, say, even when the scene's English prompt still has the heroine. A drawn frame doesn't change — click «Another version».
 
 #### Last frame
 

@@ -1,6 +1,6 @@
 *Idea · [Русский](%D0%9A%D0%BB%D0%B8%D0%BF-%D0%B8%D0%B7-%D0%BF%D0%B5%D1%81%D0%BD%D0%B8-%28%D0%98%D0%B4%D0%B5%D1%8F%29) · [Contents](Home)*
 
-The second switch on the main screen is «Clip». Scenes are cut not by 5 s but by the song's bars, and the Writer writes along its parts.
+The «Clip: all settings» link under the «What are we shooting?» box (or «Step by step» with a song — with the default choices): a clip step by step, your choice at each (in one click — the «Make the video» section). Scenes are cut not by 5 s but by the song's bars, and the Writer writes along its parts.
 
 ![A music video's storyboard: the song's parts, the scenes cut to its bars](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/04-music-video.png)
 *A music video's storyboard: the song's parts, the scenes cut to its bars*
@@ -32,6 +32,10 @@ Buttons under the waveform: «30 s», «45 s», «1 min», «1.5 min», «Whole 
 #### Who's in the shot
 
 As on the Idea screen: one hero, several or no people.
+
+#### A singer that is not a person
+
+If the singer is an animal, a robot or a creature, the clip is shot differently: the singing scene's first frame is its own first beat, the text has no «singing voice» and no «lips closed», and there is no lips check. People from the lyrics are not added to the frame, and the Writer picks pronouns by the kind (an animal is «he»). Plans written in 0.3.0 work this way; older plans stay as they were.
 
 #### What the writer writes
 

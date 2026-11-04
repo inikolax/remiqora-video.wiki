@@ -10,7 +10,7 @@ Each node does one thing. The header’s color is who does the work, a port’s 
 
 model shoots · Writer (LLM) · join, ffmpeg and RTX · Krea 2 draws · clip rebuild · Krea 2 and LTX 2.3 fix faces · your data
 
-text · look · picture · scene, video · sound · LoRA
+text · look · picture · scene, video · sound · LoRA · song
 
 ### Writer
 
@@ -29,7 +29,7 @@ What the video is about, in your language (set on «Models» → «Writer»). «
 - `look` — the hero’s description, into the Writer’s «heroes» input
 - `picture` — the hero’s photo, into a Scene’s «faces» input (Ref2VA)
 
-Photo, gender, age, look and outfit in English. «Describe from photo» fills them in by button. You can describe the hero in your language and press «Translate to English»: the Writer splits the description into look and outfit.
+Photo, «Who is it» (person, animal, robot, creature), gender and age for a person only, look and outfit in English. «Describe from photo» fills them in by button. You can describe the hero in your language and press «Translate to English»: the Writer splits the description into look and outfit.
 
 #### Writer
 
@@ -39,6 +39,25 @@ Photo, gender, age, look and outfit in English. «Describe from photo» fills th
 - `heroes` — who is in the frame, from «Hero» nodes, several if you like
 
 Writes a storyboard from the idea and the heroes («Write»). «Expand into scenes» places prompts and scenes, a join and an output to the right; after «Rewrite», the same nodes get new texts and keep their seeds.
+
+#### Song
+
+*Outputs*
+
+- `song` — bars, parts, words and the piece, into the Clip writer’s «song» input
+- `track` — the song itself, into a Montage’s «track» (on the bars) or a Scene’s «voice»: LTX 2.3 shoots to it
+
+A song for a clip: upload the file and its bars and parts are found at once. «Recognise the words» (Demucs + Whisper, ~40 s on the GPU) gives singing scenes; without it the clip writer recognises the words itself before «Write». The piece: the whole song, «the best minute» (about a minute with the first chorus, as the «Song → clip» button takes it) or your own — from which second and how long; the piece snaps to the bars.
+
+#### Clip writer
+
+*Inputs*
+
+- `song` — from a «Song» node
+- `idea` — a line of idea or mood, optional
+- `heroes` — one «Hero»: a photo or a look, optional
+
+The «Song → clip» button’s writer, in the graph: «Write» cuts the song’s piece into scenes on the bars (loud parts shorter), marks the singing ones and the inserts without a face, writes the treatment and every scene; the singers get a push-in or an orbit; the delivery and the look come from «Project style». «Expand into scenes» puts «Prompt → Scene» chains as long as their bars on the right (a part of the song is a row), frames with the hero (FLUX.2 Klein from the hero’s photo, without one from a Krea 2 portrait), **places** as the button has them: the writer groups the scenes into a few places, each gets its own Krea 2 «Picture» (the empty set), and a scene’s frame is drawn in its place (the face the first reference, the place the second); inserts without a face start from a frame of the place itself; scenes from a picture are shot with a **pre-roll** — 8 frames before their bar, the montage cuts the still start; the model that sings to the track for the singing scenes, a «Join on the bars» with the song, the hero’s face on its «face» input and «Check the faces» on, and an «Output». A script written before 3 November 2026 expands as before — without places, pre-rolls or the face check (press «Rewrite» to get them). Again — it updates only its own nodes: your nodes and links stay untouched, and it asks about its own ones you edited — replace them or keep them. From then on it is an ordinary graph: your own intro, two endings, a short and a long version, a style LoRA, one scene by another model.
 
 ### Scenes
 
@@ -202,12 +221,14 @@ Scenes in order (the order is in the panel on the right). A continuation from it
 *Inputs*
 
 - `scenes` — clips for the montage, from Scenes and «Video → video», as many as you like
+- `track` — optional: a «Song» (on the bars) or a «Track», the sound under the montage
+- `face` — optional: the hero’s photo or portrait, for «Check the faces»
 
 *Outputs*
 
 - `video` — the edited video, into Music or an Output
 
-A join with an editor, the same one the storyboard has: trimming, splitting (S), copies, speed, transitions, scene takes, sounds from files, undo. «Open montage» in the node panel; the montage is stored in the node, each branch has its own. «Video → video» clips come each as a separate clip, without takes. The track comes from a «Music» node after it.
+A join with an editor, the same one the storyboard has: trimming, splitting (S), copies, speed, transitions, scene takes, sounds from files, undo. «Open montage» in the node panel; the montage is stored in the node, each branch has its own. «Video → video» clips come each as a separate clip, without takes. The track comes from a «Music» node after it. **«On the song’s bars»** (the «Join on the bars» after «Expand into scenes»): the clip’s scenes are cut on their own bars, yours in whole beats, a Song on the «track» input: it goes under the video from the bar of the clip’s first scene (later after your intro), the scenes’ sound off, a flash on the way into a loud part, as the «Song → clip» button does. In the montage editor the song shows on the «Music» lane — from the bar and the second of the video it will come in at; it is changed in the «Song» node. **«Check the faces»**: before the join the scenes with the hero in a close-up or medium shot are checked against the face on the «face» input, as the button does: below 0.3 — another take with a new seed, up to 2 rounds, the likest take goes into the montage, the others stay the scene’s takes (seen in its panel).
 
 #### Track
 

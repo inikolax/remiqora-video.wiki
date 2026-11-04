@@ -6,7 +6,7 @@ You write a couple of sentences — the Writer splits them into scenes (5 s each
 
 > A young barista closes a cozy café late at night. Rain is falling outside; she switches off the lights and smiles at her reflection in the glass.
 
-*30 seconds → 6 scenes. Mood «Cinema», one hero.*
+*30 seconds → 6 scenes. Delivery «Cinema», look «Live cinema», one hero.*
 
 ### 2. Scene 1 of 6 · new scene · 0:00–0:05
 
@@ -24,7 +24,7 @@ She smiles softly to herself.
 
 *built by code, not by the Writer: every line comes from its own place. LTX and WAN get the same words as one paragraph, in their own order*
 
-**Style** — *from «Mood»; shared by the whole video*
+**Style** — *starts from «Look»; shared by the whole video*
 
 ```
 Cinematic live-action film, warm tungsten light against cool blue rain, shallow depth of field, subtle film grain.

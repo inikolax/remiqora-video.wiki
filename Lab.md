@@ -55,7 +55,7 @@ The «Preset ▾» menu: 16 whole prompts for common scenes; they are inserted i
 
 #### Translate to English
 
-On the «Русский» tab. The Writer chosen in the header translates the text into an English prompt by the H3 formula: splits it into parts, sets the times `[0s-2s]` over the scene’s length, keeps lines in quotes as written and adds `in Russian:` (or your language), so the hero says them in it. The translation opens on the English tab: check it before shooting. The source text stays; if you changed it, a yellow dot appears on the tab — translate again.<br>Translation takes 10–30 s and runs in the shared GPU queue. The Writer and the video model don’t fit in memory together, so the video model is unloaded for that time, and the next take loads it again (up to half a minute extra). A small model can make mistakes in translation; that’s what the check is for.
+On the «Русский» tab. The Writer (the model chosen on the «Models» page) translates the text into an English prompt by the H3 formula: splits it into parts, sets the times `[0s-2s]` over the scene’s length, keeps lines in quotes as written and adds `in Russian:` (or your language), so the hero says them in it. The translation opens on the English tab: check it before shooting. The source text stays; if you changed it, a yellow dot appears on the tab — translate again.<br>Translation takes 10–30 s and runs in the shared GPU queue. The Writer and the video model don’t fit in memory together, so the video model is unloaded for that time, and the next take loads it again (up to half a minute extra). A small model can make mistakes in translation; that’s what the check is for.
 
 #### How to write a prompt
 

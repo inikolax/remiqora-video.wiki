@@ -6,7 +6,7 @@ Idea, Storyboard, Video, Montage. Storyboard opens once a video is chosen; Video
 
 #### Writer
 
-The button on the right: the model that writes the storyboard and describes photos. The list has every GGUF from LM Studio's downloads folder and from `models\llm` — a model downloaded in LM Studio shows up by itself. «sees photos» means the model can describe a hero from a picture.
+The model that writes the storyboard and describes photos is chosen on the «Models» page → «Writer»; there is no picker in the header. Its name and state are shown in the footer («Writer» and the model name), and a click opens the same settings. The list has every GGUF from the writer's folders (LM Studio's downloads folder and `models\llm`) — a model downloaded in LM Studio shows up by itself. «sees photos» means the model can describe a hero from a picture. The choice is shared by every browser: the server keeps it, not the page.
 
 #### What the GPU is doing
 

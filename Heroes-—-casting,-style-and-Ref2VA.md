@@ -2,7 +2,7 @@
 
 #### Title
 
-On the «Shooting» tab, at the top; click it (there's a pencil next to it) to change it. Under it — a line like on a clapperboard: how many scenes, length, frame, mood, how many people and how long the Writer took to write the script.
+On the «Shooting» tab, at the top; click it (there's a pencil next to it) to change it. Under it — a line like on a clapperboard: how many scenes, length, frame, how many people and how long the Writer took to write the script.
 
 #### Rewrite unpinned
 
@@ -11,6 +11,10 @@ In the «Script» view (above the scenes: «Show» → «Script»), above the li
 #### Add scene
 
 In the «Grid», at the end of every episode — the «+ Scene» tile: a continuation in this episode (it starts from the last frame of the scene before it), and under it «+ New episode after» — a scene with its own first frame and place. In the «Script» — «Add scene»: a continuation after the selected one. The Writer writes the new scene from its neighbours right away. In a clip the new scene takes the second half of the scene before it (on the nearest bar), and the song's words are shared between them — the other scenes keep their place in the song; a scene shorter than 3 s can't be split so, pick another.
+
+#### Who is it
+
+For every hero on the «Heroes» tab, next to the name: **Person**, **Animal**, **Robot** or **Creature**. The Writer sets the kind from the idea: a story about a fox gets no person. The fields follow the kind: gender and age exist for a person only, the others get «Species and coat», «Robot's look» or «Creature's look» instead, and their own tweaks («fluffier», «lighter coat», «newer», «more worn», «brighter glow»). The portrait, the scene prompt and the frame name the kind, and the description opens with the body shape and the way of moving: a robot on wheels has no legs. «Describe from photo» also describes a hero that is not a person, without an age; only an animal keeps its sex. «Own description» replaces the look and the outfit with your words in any language («Describe from my words» translates them; the portrait has to be drawn again). A hero that is not a person has no face, so the face checks and the match in percent skip it.
 
 #### Casting
 

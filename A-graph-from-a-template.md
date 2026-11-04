@@ -23,7 +23,7 @@ Click the Idea: its panel opens on the right — enter a couple of sentences in 
 
 ### 4. Write the scenes
 
-Select the Writer: «Length», «People», «Mood», «Music and sound». Click «Write» — the scene plan appears in the panel (about a minute). Then «Expand into scenes»: prompts, scenes, a join and an output appear on the right.
+Select the Writer: «Length», «People», «Music and sound»; the delivery and the look are in the «Project style» bar above the canvas. Click «Write» — the scene plan appears in the panel (about a minute). Then «Expand into scenes»: prompts, scenes, a join and an output appear on the right.
 
 *The writer only works when you click the button. Changed the idea? The node shows «inputs changed — «Rewrite»».*
 

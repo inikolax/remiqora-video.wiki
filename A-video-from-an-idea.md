@@ -25,9 +25,9 @@ The «Idea» field: who, where, what happens and how it ends. «A girl in a red 
 
 «Length» goes from 15 s to 10 min, and next to it you see right away how many scenes it makes: 5 s each on H3 and WAN, 10 s each on LTX. «Frame» is 16:9, 9:16 or 1:1. «Model» is who shoots: H3 and LTX with sound and lines, WAN without sound. You can change the model later.
 
-### 4. Choose the mood and the hero
+### 4. Choose the delivery, the look and the hero
 
-«Mood»: Cinema, Clip, Commercial, Fantasy and effects, Documentary — the light, color, pace and camera of the whole video. «Who's in frame»: «One hero», «Several» or «No people». «Music and sound» is what the model composes by itself; empty means only the scene sounds.
+«Delivery» is how the story is told (Cinema, Music video, Ad, Fairy tale, Trailer…), «Look» is how the picture looks (Live cinema, Anime, Golden hour…); «Writer decides» picks them by the idea. «Who's in frame»: «One hero», «Several» or «No people». «Music and sound» is what the model composes by itself; empty means only the scene sounds.
 
 «Photo» is optional: «First frame» makes the video start from this picture, «Look only» has the writer describe the hero from it.
 

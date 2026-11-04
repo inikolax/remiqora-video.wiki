@@ -19,6 +19,10 @@ The current scene finishes and is saved; the rest wait for the next run.
 
 Interrupts the shoot; the current scene is lost.
 
+#### If the video worker dies
+
+The local worker can die in the middle of a scene (it happens when it holds almost all the memory). The studio starts it again by itself and shoots that scene once more, and the shoot goes on. The same on a model swap: a worker that still holds over half the RAM after the unload is restarted instead of loading a second model beside it.
+
 #### Download MP4, Open folder
 
 The finished video (the name carries the format, e.g. `_4k_hdr_48fps`) and the project folder.

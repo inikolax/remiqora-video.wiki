@@ -6,7 +6,7 @@ For a 30 s video: a draft on LTX takes 3.5–4 min, on FastWan about 4 min witho
 
 ### 1. Choose «No people»
 
-On the home screen, the «Writer» way: «Who's in frame» → «No people». In «Idea», the place, time of day, weather and what changes: «a misty pine forest at dawn, rays break through the branches, the fog thins, a deer steps out in the distance». «Mood»: «Documentary» for nature, «Fantasy and effects» for magic and the elements.
+On the home screen, the «Writer» way: «Who's in frame» → «No people». In «Idea», the place, time of day, weather and what changes: «a misty pine forest at dawn, rays break through the branches, the fog thins, a deer steps out in the distance». «Delivery»: «Documentary» or «Meditative» for nature; «Look»: «Enchanted forest» or «Epic fantasy» for magic and the elements.
 
 ### 2. Click «Write the scenes»
 
