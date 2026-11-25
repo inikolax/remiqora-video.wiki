@@ -20,7 +20,14 @@ text · look · picture · scene, video · sound · LoRA · song
 
 - `text` — a couple of sentences in your language, into the Writer’s «idea» input
 
-What the video is about, in your language (set on «Models» → «Writer»). «Turn into a prompt» is for when you want to shoot the idea right away, without the Writer: it translates the idea into an English prompt for the graph’s model, a «Prompt» node appears next to it, and the idea’s links to scenes and pictures move to that node.
+What the video is about, in your language. «What to make from the idea» is below the text:
+
+- **Video prompt** — an English prompt for the scene model; the links to scenes move onto it.
+- **Picture prompt** — one still frame for Krea 2 / FLUX.2; the links to pictures move onto it.
+- **Script** — a draft of 3–8 scenes into a «Note» beside it.
+- **Ask the writer** — a free talk about the idea into a «Note».
+
+No mode picked — the links decide: pictures → a picture prompt, scenes → a video prompt, both → two prompts. Everything runs only by its button.
 
 #### Hero
 
@@ -58,6 +65,24 @@ A song for a clip: upload the file and its bars and parts are found at once. «R
 - `heroes` — one «Hero»: a photo or a look, optional
 
 The «Song → clip» button’s writer, in the graph: «Write» cuts the song’s piece into scenes on the bars (loud parts shorter), marks the singing ones and the inserts without a face, writes the treatment and every scene; the singers get a push-in or an orbit; the delivery and the look come from «Project style». «Expand into scenes» puts «Prompt → Scene» chains as long as their bars on the right (a part of the song is a row), frames with the hero (FLUX.2 Klein from the hero’s photo, without one from a Krea 2 portrait), **places** as the button has them: the writer groups the scenes into a few places, each gets its own Krea 2 «Picture» (the empty set), and a scene’s frame is drawn in its place (the face the first reference, the place the second); inserts without a face start from a frame of the place itself; scenes from a picture are shot with a **pre-roll** — 8 frames before their bar, the montage cuts the still start; the model that sings to the track for the singing scenes, a «Join on the bars» with the song, the hero’s face on its «face» input and «Check the faces» on, and an «Output». A script written before 3 November 2026 expands as before — without places, pre-rolls or the face check (press «Rewrite» to get them). Again — it updates only its own nodes: your nodes and links stay untouched, and it asks about its own ones you edited — replace them or keep them. From then on it is an ordinary graph: your own intro, two endings, a short and a long version, a style LoRA, one scene by another model.
+
+#### Series
+
+*Outputs*
+
+- `text` — the bible, into the Screenplay’s «series» input
+
+The series bible the «Screenplay» reads: title, look, world, characters and «Previously». Details: [«Series and episodes»](Series-and-episodes).
+
+#### Screenplay
+
+*Inputs*
+
+- `idea` — what the episode is about, from an «Idea» node
+- `heroes` — who is in the shot, from «Hero» nodes
+- `series` — the bible, from a «Series» node
+
+The episode’s text: a row per line or action. «Expand into shots» puts a Prompt and a Scene on the right for every row. Details: [«Series and episodes»](Series-and-episodes).
 
 ### Scenes
 
@@ -99,7 +124,7 @@ Draws a frame for a Scene’s «start». The model is set in the «Who draws» f
   - an edit of the picture itself: «replace the background with a beach, the rest the same» — the translator keeps the reference’s frame;
   - with no prompt — a new photo of the person in the first reference.
 
-  In the prompt the references are «the first image», «the second image». Its own LoRA comes from the folder in «Models and settings» → FLUX.2 Klein.
+  In the prompt the references are «the first image», «the second image». Its own LoRA comes from the folder in «Settings» → FLUX.2 Klein.
 
 A prompt that feeds both a Scene and a Picture is translated twice: for the scene in the video model’s form, for the picture as a still for its model (the Prompt’s «For the picture» field).
 
@@ -114,6 +139,7 @@ A prompt that feeds both a Scene and a Picture is translated twice: for the scen
 - `LoRA` — LoRA sets from a «LoRA» node; a LoRA from a sample also changes the model that shoots
 - `scene` — the sample clip for IC-LoRA and Ref2VA LoRA: its length and frame are used
 - `voice` — the voice sample for ID-LoRA, from a «Track» or a «Scene sound»
+- `sound` — a ready sound H3 draws the scene under: the lips follow it and it is the clip’s sound; from a «Track» (recorded or uploaded) or a «Scene sound». A «Prompt» line has its own recording too: the «Own sound» button
 
 *Outputs*
 

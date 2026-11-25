@@ -14,7 +14,7 @@ LTX 2.3 only, when your own track is loaded. Each scene gets the piece of the tr
 
 #### LoRA
 
-Fine-tunes of the video model; each model has its own folder inside the models folder: H3 `loras\h3`, LTX 2.3 `loras\ltx23`, LTX 2.5 `loras\ltx25`, WAN and FastWan share `loras\wan5b`, Krea 2 `loras\krea2` (the folders are changed in «Models and settings»). Put a .safetensors into the folder and the LoRA shows up in the list by itself. «+ from library» shows the video model’s LoRA, the slider is the strength, × removes it. 0.6–1 is usually enough; higher, and the LoRA’s style overrides the prompt. Changing a LoRA or its strength reshoots the whole video. If you switch the video model, the other model’s LoRA stay in the list but don’t act (a yellow line), and scenes with their own model (a clip) take only their own.
+Fine-tunes of the video model; each model has its own folder inside the models folder: H3 `loras\h3`, LTX 2.3 `loras\ltx23`, LTX 2.5 `loras\ltx25`, WAN and FastWan share `loras\wan5b`, Krea 2 `loras\krea2` (the folders are changed in «Settings»). Put a .safetensors into the folder and the LoRA shows up in the list by itself. «+ from library» shows the video model’s LoRA, the slider is the strength, × removes it. 0.6–1 is usually enough; higher, and the LoRA’s style overrides the prompt. Changing a LoRA or its strength reshoots the whole video. If you switch the video model, the other model’s LoRA stay in the list but don’t act (a yellow line), and scenes with their own model (a clip) take only their own.
 
 #### Picture LoRA
 

@@ -1,6 +1,6 @@
 *Tools · [Русский](%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%B2-.env) · [Contents](Home)*
 
-The `.env` file in the program folder (the sample is `.env.example`). All values have defaults for this machine. Paths and folders are easier to set on the «Models» page: there they are saved to `data\settings.json` over `.env`, without a restart.
+The `.env` file in the program folder (the sample is `.env.example`). All values have defaults for this machine. Paths and folders are easier to set on the «Settings» page: there they are saved to `data\settings.json` over `.env`, without a restart.
 
 #### H3\_MODEL\_ROOTS
 

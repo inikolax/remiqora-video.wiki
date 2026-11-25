@@ -1,6 +1,6 @@
 *Scenarios · [Русский](%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA) · [Contents](Home)*
 
-From an empty folder to a studio that sees its video model, the writer and the tools. At the end, every «Models and settings» section has a green dot next to the models you will shoot with.
+From an empty folder to a studio that sees its video model, the writer and the tools. At the end, every «Settings» section has a green dot next to the models you will shoot with.
 
 ![The installer: the computer check and the choice of model sets](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/09-installer.png)
 *The installer: the computer check and the choice of model sets*
@@ -22,9 +22,9 @@ Run `dev.bat`. The first time, it installs the page packages (Node.js needed), t
 
 *Closing the «Remiqora Video» window stops the studio. The video model starts by itself on the first shoot; its log is `data\h3worker.log`.*
 
-### 3. Open «Models and settings»
+### 3. Open «Settings»
 
-The «Models» button in the header. Sections on the left: «Video H3», «Ref2VA», «LTX 2.5», «LTX 2.3», «WAN 2.2 5B», «Krea 2 — pictures», «Writer», «LoRA», «Tools». The dot next to a section shows whether everything is in place; next to it, how much disk space it takes.
+The gear «Settings» button in the header. Sections on the left: «General», «Where the models run», «Video H3», «Ref2VA», «LTX 2.5», «LTX 2.3», «WAN 2.2 5B», «Krea 2 — pictures», «Writer», «LoRA». The tools (engine core, ffmpeg and others) are under «General». The dot next to a section shows whether everything is in place; next to it, how much disk space it takes.
 
 ### 4. Download your model's weights
 
@@ -58,4 +58,4 @@ The bar under the header shows what the graphics card is doing: a purple dot mea
 
 > 💡 You don't need every model at once. Download one; a model without files shows «no weights» in the «Model» list.
 
-Next: [A video from an idea](A-video-from-an-idea) · [Models and settings](Models-and-settings) · [Settings in .env](Settings-in-.env)
+Next: [A video from an idea](A-video-from-an-idea) · [Settings: models](Settings-%E2%80%94-models) · [Settings in .env](Settings-in-.env)

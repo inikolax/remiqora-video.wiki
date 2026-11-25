@@ -10,7 +10,7 @@ The video model is chosen at creation and changed in the storyboard panel («Mod
 | **WAN 2.2 5B** | picture only; Apache-2.0 license, fine for commercial use too | none | 5 s | 960×544 / 1280×704 | ≈ 120 s | `loras\wan5b` |
 | **WAN 2.2 5B · FastWan** | the same as WAN, several times faster: 8 steps instead of 20 | none | 5 s | 960×544 / 1280×704 | ≈ 40 s | same as WAN |
 
-Times are measured on an RTX 4080 with the model already in memory; «Models and settings» shows this machine’s measurements. The LoRA folders are in `models\loras` and are changed there too. In the storyboard, scenes are 5 s each, 10 s on LTX.
+Times are measured on an RTX 4080 with the model already in memory; «Settings» shows this machine’s measurements. The LoRA folders are in `models\loras` and are changed there too. In the storyboard, scenes are 5 s each, 10 s on LTX.
 
 #### LTX: two stages
 
@@ -30,4 +30,4 @@ Each model has its own scene keys: what one model shot isn’t mixed up with ano
 
 #### Weights
 
-«Models and settings» → the model’s section: which files are needed, where they are, where to download them. Without weights, a model is marked «no weights» in the list.
+«Settings» → the model’s section: which files are needed, where they are, where to download them. Without weights, a model is marked «no weights» in the list.

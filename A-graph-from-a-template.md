@@ -43,7 +43,7 @@ The storyboard can't do this. Select the last Scene and click «Duplicate branch
 
 In the storyboard, «Graph» in the «Cards / Graph» switch shows it on the canvas; «Copy as a graph project» in its panel makes a separate graph with the same keys — shot scenes come from the cache. To go back, «Build storyboard» in the graph panel: only from a straight graph (one output, one join, 5 s scenes).
 
-> 💡 **Keys.** Select a node and click «Add» — the new one appears next to it and connects by itself if the ports match. <kbd>Ctrl</kbd> <kbd>C</kbd> / <kbd>Ctrl</kbd> <kbd>V</kbd> copy nodes with their links, <kbd>Ctrl</kbd> <kbd>Z</kbd> undoes any edit, <kbd>?</kbd> shows all keys.
+> 💡 **Keys.** Select a node and click «Add» — the top shows what usually goes after it and before it; the new one appears next to it and connects by itself if the ports match. The list has a search. <kbd>Ctrl</kbd> <kbd>C</kbd> / <kbd>Ctrl</kbd> <kbd>V</kbd> copy nodes with their links, <kbd>Ctrl</kbd> <kbd>Z</kbd> undoes any edit, <kbd>?</kbd> shows all keys.
 
 > 💡 Until a scene copy is changed, its key is the same — it is shot once. Edit a scene and it is reshot along with everything that starts from its frame; neighboring branches are not.
 

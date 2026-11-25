@@ -1,6 +1,6 @@
-*Tools · [Русский](%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8) · [Contents](Home)*
+*Tools · [Русский](%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%E2%80%94-%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8) · [Contents](Home)*
 
-The «Models» page in the header. Sections on the left: «H3 video», «Ref2VA», «LTX 2.5», «LTX 2.3», «WAN 2.2 5B» (with the FastWan LoRA), «Krea 2 — pictures», «Writer», «LoRA», «Tools»; a dot shows whether everything is in place, next to it how much disk space it takes. At the top, all models on disk in one bar. Everything is saved at once, no restart needed.
+The «Settings» page in the header (the gear); its «General» section holds the engine, folders and language: see «Settings: general». Sections on the left: «General», «Where the models run», «H3 video», «Ref2VA», «LTX 2.5», «LTX 2.3», «WAN 2.2 5B» (with the FastWan LoRA), «Krea 2 — pictures», «Writer», «LoRA»; a dot shows whether everything is in place, next to it how much disk space it takes. At the top, all models on disk in one bar. Everything is saved at once, no restart needed.
 
 ![The Models page: the weights by role, downloads and folders](https://raw.githubusercontent.com/inikolax/remiqora-video/master/docs/screenshots/en/08-models.png)
 *The Models page: the weights by role, downloads and folders*
@@ -23,7 +23,7 @@ Files download in the background one at a time. «Stop» keeps what’s download
 
 #### Writer
 
-The writer's model is chosen here (there is no picker in the header; its name is shown in the footer), and so are the context, GGUF folders and download by Hugging Face link.
+The writer's model is chosen here (there is no picker in the header; its name is shown in the footer), and so are the GGUF folders and download by Hugging Face link. The context and the text language are on the «Settings» page.
 
 #### Krea 2 — pictures
 
@@ -39,7 +39,11 @@ In the «H3 video» section: needed only for gated models, kept in `data\hf_toke
 
 #### Tools
 
-Paths to the ComfyUI core, its Python, llama-server, ffmpeg and ffprobe, RIFE and RTX Video; each shows whether it was found. «As in .env» restores the value from .env or the default; a new core or Python is picked up from the next shoot.
+The paths to the ComfyUI core, its Python, llama-server, ffmpeg, RIFE and RTX Video moved to the «Settings» page.
+
+#### H3 speed
+
+«H3 video» → «Parameters» has the «Batch prompt encoding» switch (on): the prompts of all H3 scenes of a run are encoded in one text-encoder load — ~10–15 s faster per scene, same video, ~3 GB more RAM. «Fast attention» is now under «Settings».
 
 #### Folders and paths
 

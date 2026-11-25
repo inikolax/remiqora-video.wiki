@@ -6,7 +6,7 @@ A 5 s draft scene is about 2 MB, but every scene piles up takes, a draft and a f
 
 ### 1. See what takes up space
 
-«Models and settings»: at the top, «Models on disk» — all weights in one bar with each model's color; on the left, next to each section, how much it takes.
+«Settings»: at the top, «Models on disk» — all weights in one bar with each model's color; on the left, next to each section, how much it takes.
 
 ### 2. Open the video's folder
 
@@ -58,4 +58,4 @@ Video model and Krea weights live in the `H3_MODEL_ROOTS` folders (by default `m
 
 > 💡 The DaVinci export and «Build storyboard» from a graph don't copy scenes; they create a hard link to the same file (on the same drive): it takes no extra space, but the space is freed only when all links are deleted. Empty the Windows Recycle Bin yourself — until then the space isn't freed either.
 
-Next: [Cache and time](Cache-and-time) · [Models and settings](Models-and-settings) · [Settings in .env](Settings-in-.env) · [Fix one scene](Fix-one-scene)
+Next: [Cache and time](Cache-and-time) · [Settings: models](Settings-%E2%80%94-models) · [Settings in .env](Settings-in-.env) · [Fix one scene](Fix-one-scene)

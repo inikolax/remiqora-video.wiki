@@ -16,7 +16,13 @@ A video built from nodes on a canvas: scenes, photos, LoRA, joins, music and out
 
 ### 1. Add nodes
 
-«Add» above the canvas: each node has an icon and a line on what it’s for. If a node is selected, the new one goes next to it and links to it by itself when the ports match: select the Idea and add a Writer, and «text» goes into «idea». With nothing selected, the node goes to the middle of the screen. «Templates» is a ready piece of graph. Nodes move with the mouse, the panel on the right edits the selected one.
+«Add» above the canvas opens the list of nodes with a search; at the bottom, what the node under the cursor is for and what it takes and gives.
+
+- A node is selected: «Will link to…» on top shows what usually goes after it and before it. The new one goes next to it and links when the ports match: select the Idea and add a Writer, and «text» goes into «idea».
+- Nothing selected: «Recent» on top, and the node goes to the middle of the screen.
+- The search looks in names and descriptions: <kbd>↑</kbd> <kbd>↓</kbd> pick, <kbd>Enter</kbd> adds, <kbd>Esc</kbd> closes.
+- A dimmed node can't link to the selected one, but you can still add it. «Note» and «Group» are at the bottom.
+- «Templates» is a ready piece of graph. Nodes move with the mouse, the panel on the right edits the selected one.
 
 ### 2. Watch «Next»
 

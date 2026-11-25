@@ -45,6 +45,7 @@ Start with one video taken apart from idea to film: **[From idea to video](From-
 - [Home: «What are we shooting?»](Home-%E2%80%94-What-are-we-shooting)
 - [Clip from a song](Clip-from-a-song)
 - [Make the video](Make-the-video)
+- [Beat clip](Beat-clip)
 
 ### Storyboard
 
@@ -67,10 +68,13 @@ Start with one video taken apart from idea to film: **[From idea to video](From-
 
 - [Project graph](Project-graph)
 - [Graph nodes](Graph-nodes)
+- [Actors: the hero library](Actors-%E2%80%94-the-hero-library)
+- [Series and episodes](Series-and-episodes)
 
 ### Tools
 
 - [Lab](Lab)
-- [Models and settings](Models-and-settings)
+- [Settings: models](Settings-%E2%80%94-models)
+- [Settings: general](Settings-%E2%80%94-general)
 - [Where the models run: the cloud](Where-the-models-run-%E2%80%94-the-cloud)
 - [Settings in .env](Settings-in-.env)

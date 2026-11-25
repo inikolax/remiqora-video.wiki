@@ -42,6 +42,7 @@
 - [Home: «What are we shooting?»](Home-%E2%80%94-What-are-we-shooting)
 - [Clip from a song](Clip-from-a-song)
 - [Make the video](Make-the-video)
+- [Beat clip](Beat-clip)
 
 **Storyboard**
 
@@ -64,11 +65,14 @@
 
 - [Project graph](Project-graph)
 - [Graph nodes](Graph-nodes)
+- [Actors: the hero library](Actors-%E2%80%94-the-hero-library)
+- [Series and episodes](Series-and-episodes)
 
 **Tools**
 
 - [Lab](Lab)
-- [Models and settings](Models-and-settings)
+- [Settings: models](Settings-%E2%80%94-models)
+- [Settings: general](Settings-%E2%80%94-general)
 - [Where the models run: the cloud](Where-the-models-run-%E2%80%94-the-cloud)
 - [Settings in .env](Settings-in-.env)
 
@@ -118,6 +122,7 @@
 - [Главная: «Что снимаем?»](%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%E2%80%94-%D0%A7%D1%82%D0%BE-%D1%81%D0%BD%D0%B8%D0%BC%D0%B0%D0%B5%D0%BC)
 - [Клип из песни](%D0%9A%D0%BB%D0%B8%D0%BF-%D0%B8%D0%B7-%D0%BF%D0%B5%D1%81%D0%BD%D0%B8-%28%D0%98%D0%B4%D0%B5%D1%8F%29)
 - [Сделать ролик](%D0%A1%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C-%D1%80%D0%BE%D0%BB%D0%B8%D0%BA)
+- [Бит-клип](%D0%91%D0%B8%D1%82-%D0%BA%D0%BB%D0%B8%D0%BF)
 
 **Раскадровка**
 
@@ -140,11 +145,14 @@
 
 - [Проект-граф](%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82-%D0%B3%D1%80%D0%B0%D1%84)
 - [Узлы графа](%D0%A3%D0%B7%D0%BB%D1%8B-%D0%B3%D1%80%D0%B0%D1%84%D0%B0)
+- [Актёры: библиотека героев](%D0%90%D0%BA%D1%82%D1%91%D1%80%D1%8B-%E2%80%94-%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0-%D0%B3%D0%B5%D1%80%D0%BE%D0%B5%D0%B2)
+- [Сериал и серии](%D0%A1%D0%B5%D1%80%D0%B8%D0%B0%D0%BB-%D0%B8-%D1%81%D0%B5%D1%80%D0%B8%D0%B8)
 
 **Инструменты**
 
 - [Лаборатория](%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D1%8F)
-- [Модели и настройки](%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8)
+- [Настройки: модели](%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%E2%80%94-%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8)
+- [Настройки: общие](%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%E2%80%94-%D0%BE%D0%B1%D1%89%D0%B8%D0%B5)
 - [Где работают модели: облако](%D0%93%D0%B4%D0%B5-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D1%8E%D1%82-%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8-%E2%80%94-%D0%BE%D0%B1%D0%BB%D0%B0%D0%BA%D0%BE)
 - [Настройки в .env](%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%B2-.env)
 

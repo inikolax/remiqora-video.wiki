@@ -45,6 +45,6 @@ Step «4 Montage» in the header. «Magnet» (the <kbd>M</kbd> key) makes clip t
 
 > 💡 Don't reorder or speed up scenes in the montage without need: the track pieces are counted from the storyboard, and the lips will drift off the song. Trimming the ends and cuts on beats are safe.
 
-> 💡 For «Singer's photo» the writer must see pictures: in «Models and settings» → «Writer» such a model is labeled «sees photos».
+> 💡 For «Singer's photo» the writer must see pictures: in «Settings» → «Writer» such a model is labeled «sees photos».
 
 Next: [A clip from a song: reference](Clip-from-a-song), [Montage step by step](Montage-and-export-to-DaVinci-Resolve), [Shoot to the track](Quality%2C-LoRA%2C-music%2C-output)

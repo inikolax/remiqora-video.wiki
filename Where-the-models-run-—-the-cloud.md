@@ -1,6 +1,6 @@
 *Tools · [Русский](%D0%93%D0%B4%D0%B5-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D1%8E%D1%82-%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8-%E2%80%94-%D0%BE%D0%B1%D0%BB%D0%B0%D0%BA%D0%BE) · [Contents](Home)*
 
-«Models» → «Where the models run». Projects, the montage and finished videos **always stay on this computer** — only where the models shoot and the writer writes changes. You can switch at any time, without restarting the studio.
+«Settings» → «Where the models run». Projects, the montage and finished videos **always stay on this computer** — only where the models shoot and the writer writes changes. You can switch at any time, without restarting the studio.
 
 **This computer**Your own NVIDIA card from 16 GB. Free; the weights download here.
 

@@ -6,7 +6,7 @@ A shot clip redone through a LoRA that reads the clip itself: remove the backgro
 
 ### 1. Put the LoRA into its folder
 
-An IC-LoRA goes into the LoRA folder of its LTX version (LTX 2.3 also has `ltx\ic-loras`), a Ref2VA LoRA into the H3 LoRA folder. The folders are in «Models and settings». The node recognizes by itself that the LoRA reads a clip; how to run it comes from its profile.
+An IC-LoRA goes into the LoRA folder of its LTX version (LTX 2.3 also has `ltx\ic-loras`), a Ref2VA LoRA into the H3 LoRA folder. The folders are in «Settings». The node recognizes by itself that the LoRA reads a clip; how to run it comes from its profile.
 
 *No profile means default settings; your own go into a &lt;name&gt;.v2v.json file next to the LoRA.*
 

@@ -13,7 +13,7 @@ Each model has its own folders; one model's LoRA doesn't fit another. By default
 
 *In .env these are LORA\_DIRS, LTX23\_LORA\_DIRS, LTX25\_LORA\_DIRS, WAN\_LORA\_DIRS, KREA\_LORA\_DIRS.*
 
-### 2. Check it on the «Models» page
+### 2. Check it on the «Settings» page
 
 The «LoRA» section lists the H3 folders, each with an «Open» button. The «LTX 2.5», «LTX 2.3», «WAN 2.2 5B» sections have «LoRA folders for …» (one per line, «Add folder…») and a «LoRA for …» list: the file kind, size, rank, «trigger: …». A yellow label means the file seems to be for another model or isn't tested on this one; full weights instead of a LoRA are blocked.
 
@@ -23,7 +23,7 @@ Open the video from the list on the home screen. In the shooting panel, under «
 
 ### 4. Enter the trigger
 
-If the LoRA has a trigger word (shown in the «Models» list), without it in the prompt the LoRA may barely work. Enter it in the «Prompt for the model, as is» field. A writer's scene builds its prompt from fields: click «Write the prompt myself» in the inspector, and the built prompt moves into that field.
+If the LoRA has a trigger word (shown in the «Settings» list), without it in the prompt the LoRA may barely work. Enter it in the «Prompt for the model, as is» field. A writer's scene builds its prompt from fields: click «Write the prompt myself» in the inspector, and the built prompt moves into that field.
 
 ### 5. Give one scene its own LoRA
 
@@ -41,4 +41,4 @@ Copy the scene's prompt into the Lab, add the LoRA and click «Shoot on all mode
 
 > 💡 Find the strength in the Lab, not in the video: there one scene is reshot, while in the video a strength change reshoots them all. Keep the seed the same and change only the slider.
 
-Next: [Quality, LoRA, music, output](Quality%2C-LoRA%2C-music%2C-output), [Video models](Video-models-%E2%80%94-H3%2C-LTX%2C-WAN), [Models and settings](Models-and-settings)
+Next: [Quality, LoRA, music, output](Quality%2C-LoRA%2C-music%2C-output), [Video models](Video-models-%E2%80%94-H3%2C-LTX%2C-WAN), [Settings: models](Settings-%E2%80%94-models)
